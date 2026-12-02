@@ -135,6 +135,7 @@ def report():
     print(df.groupby("Category")["Amount"].sum())
 
 # Main Menu
+print("Welcome to the Smart Expense Tracker!")
 while True:
 
     print("\n===== SMART EXPENSE TRACKER =====")
