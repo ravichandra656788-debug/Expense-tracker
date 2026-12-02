@@ -44,8 +44,6 @@ Beyond basic record-keeping, the application generates detailed statistical repo
 Expense-tracker/
 ├── smart expense tracker.py        # Main Python application script
 ├── expenses.csv                    # CSV file storing expense records
-├── Smart expense tracker report.pdf # Project report
-├── Smart Expense Tracker.pdf       # Project presentation slides
 └── README.md                       # Project documentation
 ```
 
