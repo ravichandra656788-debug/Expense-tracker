@@ -1,8 +1,7 @@
 # Smart Expense Tracker
 
-A Python-based, menu-driven personal finance application designed to help users record, categorize, analyze, and visualize their expenses, while also predicting future monthly spending using Machine Learning.
+A Python-based, menu-driven personal finance application designed to help users record, categorize, analyze, and visualize their expenses, while also predicting future monthly spending using scikit-learn python library.
 
-Developed as a **Python For Data Science (B25CS0102)** project at the School of Computer Science and Engineering, **REVA University, Bengaluru**.
 
 ---
 
@@ -101,10 +100,3 @@ Enter Choice:
 Select any option (`1–6`) by entering the corresponding number and following the on-screen prompts.
 
 ---
-
-## Contributors
-
-- **Ravichandra H** (R25EA188)
-- **Praveen Kankali** (R25EA175)
-- **Meraj** (R25EA138)
-- **Nishanth S** (R25EA154)
