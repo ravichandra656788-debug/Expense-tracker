@@ -1,0 +1,50 @@
+Month,Category,Description,Amount
+1,Food,Lunch,250.0
+1,Travel,Bus Pass,600.0
+1,Shopping,T-Shirt,800.0
+1,Education,Books,1200.0
+2,Food,Dinner,300.0
+2,Travel,Auto Fare,200.0
+2,Shopping,Shoes,1500.0
+2,Entertainment,Movie,350.0
+3,Food,Groceries,1000.0
+3,Travel,Fuel,1200.0
+3,Education,Online Course,2000.0
+3,Health,Medicine,500.0
+4,Food,Restaurant,700.0
+4,Shopping,Headphones,1800.0
+4,Travel,Train Ticket,900.0
+4,Entertainment,Game,600.0
+5,Food,Groceries,1200.0
+5,Health,Doctor Visit,800.0
+5,Shopping,Bag,1000.0
+5,Travel,Fuel,1300.0
+6,Food,Lunch,400.0
+6,Education,Exam Fee,2500.0
+6,Entertainment,Netflix,199.0
+6,Shopping,Clothes,2200.0
+7,Food,Groceries,1300.0
+7,Travel,Fuel,1400.0
+7,Shopping,Watch,1800.0
+7,Health,Vitamins,600.0
+8,Food,Restaurant,900.0
+8,Education,Workshop Fee,1500.0
+8,Travel,Bus Pass,700.0
+8,Entertainment,Cinema,450.0
+9,Food,Groceries,1400.0
+9,Shopping,Mobile Accessories,1200.0
+9,Travel,Fuel,1500.0
+9,Health,Checkup,900.0
+10,Food,Dinner,800.0
+10,Education,Study Materials,1800.0
+10,Shopping,Footwear,1600.0
+10,Entertainment,Concert,1000.0
+11,Food,Groceries,1500.0
+11,Travel,Train Ticket,1100.0
+11,Shopping,Jacket,2500.0
+11,Health,Medicine,700.0
+12,Food,Restaurant,1000.0
+12,Education,Certification Course,3000.0
+12,Travel,Fuel,1600.0
+12,Entertainment,Holiday Trip,2500.0
+1,Food,sd,235.0
